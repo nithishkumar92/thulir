@@ -80,40 +80,52 @@ body.menu-open .whatsapp-float {
 .logo {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 12px;
   z-index: 1001;
+  text-decoration: none;
 }
 
 .logo-img {
-  height: 55px;
-  width: 55px;
-  object-fit: cover;
+  height: 50px;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
 }
 
 .logo-text {
   display: flex;
   flex-direction: column;
-  font-family: 'Comfortaa', cursive;
+  justify-content: center;
+  gap: 5px;
+  padding-left: 12px;
+  border-left: 1.5px solid rgba(176, 141, 87, 0.45);
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
 }
 
 .logo-main {
-  font-size: 1.9rem;
-  font-weight: 700;
-  background: linear-gradient(135deg, var(--primary-gold), var(--secondary-gold));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  line-height: 1;
-  letter-spacing: -0.5px;
-  text-transform: capitalize;
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #23272f;
+  line-height: 0.9;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .logo-sub {
-  font-size: 0.75rem;
+  font-size: 0.62rem;
   font-weight: 600;
-  color: var(--light-text);
-  letter-spacing: 3px;
+  color: #a07a3f;
+  line-height: 1;
+  letter-spacing: 3.6px;
   text-transform: uppercase;
+}
+
+@media (max-width: 480px) {
+  .logo { gap: 9px; }
+  .logo-img { height: 42px; }
+  .logo-text { padding-left: 9px; gap: 4px; }
+  .logo-main { font-size: 1.3rem; letter-spacing: 1.5px; }
+  .logo-sub { font-size: 0.54rem; letter-spacing: 3px; }
 }
 
 .nav-links {
