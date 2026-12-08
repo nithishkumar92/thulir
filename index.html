@@ -48,11 +48,115 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@400;500;600&family=Comfortaa:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="images/gallery-v2/sudharshan-rk-nagar/01.jpg">
+  <script src="gallery-v2-data.js?v=20261209"></script>
+  <style>
+    body.home-v2 { padding-top: 0; background: #f7f5f0; font-family: 'Inter', 'Outfit', sans-serif; color: #1c2230; }
+    .hm-wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+    .hm-kicker { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: #a88734; font-weight: 700; }
+    .hm-h2 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 42px); line-height: 1.1; margin: 10px 0 12px; color: #14171f; }
+    .hm-h2 em { font-style: normal; color: #a88734; }
+    .hm-lead { color: #5b6170; font-size: 16px; line-height: 1.65; max-width: 640px; margin: 0; }
+    .hm-sec { padding: 80px 0; }
+    @media (max-width: 640px) { .hm-sec { padding: 56px 0; } }
+    .hm-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 30px; }
+    .hm-link { color: #a88734; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .hm-link:hover { text-decoration: underline; }
+    .hm-btn { display: inline-flex; align-items: center; gap: 9px; padding: 14px 22px; border-radius: 12px; font-weight: 700; font-size: 15px; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+    .hm-btn:hover { transform: translateY(-2px); }
+    .hm-btn.gold { background: linear-gradient(135deg, #a88734, #d4af37); color: #14171f; box-shadow: 0 8px 24px rgba(168,135,52,.35); }
+    .hm-btn.ghost { background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.35); backdrop-filter: blur(6px); }
+    .hm-btn.wa { background: #25d366; color: #fff; }
+
+    /* Hero */
+    .hm-hero { position: relative; min-height: 92vh; display: flex; align-items: flex-end; color: #fff; overflow: hidden; background: #14171f; }
+    .hm-hero img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+    .hm-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,23,31,.55) 0%, rgba(20,23,31,.25) 35%, rgba(20,23,31,.88) 100%); }
+    .hm-hero .hm-wrap { position: relative; z-index: 1; width: 100%; padding-top: 120px; padding-bottom: 40px; }
+    .hm-hero h1 { font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(36px, 6.4vw, 76px); line-height: 1.02; margin: 12px 0 16px; max-width: 900px; }
+    .hm-hero h1 em { font-style: normal; color: #d4af37; }
+    .hm-hero p { font-size: clamp(15px, 1.6vw, 18px); line-height: 1.6; color: #e3e5ea; max-width: 640px; margin: 0 0 26px; }
+    .hm-hero .hm-kicker { color: #e6c766; }
+    .hm-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hm-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 42px; background: rgba(255,255,255,.15); border-radius: 16px; overflow: hidden; backdrop-filter: blur(8px); }
+    .hm-stats div { background: rgba(20,23,31,.55); padding: 18px 20px; }
+    .hm-stats b { display: block; font-family: 'Syne', sans-serif; font-size: clamp(24px, 3vw, 34px); color: #fff; }
+    .hm-stats span { font-size: 13px; color: #c3c7cf; }
+    .hm-portal { display: inline-block; margin-top: 16px; color: #c3c7cf; font-size: 13.5px; text-decoration: none; }
+    .hm-portal:hover { color: #fff; }
+    @media (max-width: 760px) { .hm-stats { grid-template-columns: repeat(2, 1fr); } .hm-hero { min-height: 100svh; } .hm-hero::after { background: linear-gradient(180deg, rgba(20,23,31,.6) 0%, rgba(20,23,31,.55) 30%, rgba(20,23,31,.92) 100%); } .hm-hero p { text-shadow: 0 1px 8px rgba(0,0,0,.5); } .hm-btn { padding: 13px 18px; font-size: 14.5px; } }
+
+    /* Projects */
+    .hm-proj { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    @media (max-width: 1000px) { .hm-proj { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .hm-proj { grid-template-columns: 1fr; } }
+    .hm-card { display: block; background: #fff; border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; box-shadow: 0 1px 2px rgba(20,23,31,.06), 0 8px 24px rgba(20,23,31,.06); transition: transform .25s, box-shadow .25s; }
+    .hm-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(20,23,31,.12); }
+    .hm-card .pic { position: relative; aspect-ratio: 4 / 3; background: #e9e5db; overflow: hidden; }
+    .hm-card .pic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s; }
+    .hm-card:hover .pic img { transform: scale(1.04); }
+    .hm-card .tag { position: absolute; top: 12px; left: 12px; background: rgba(255,255,255,.94); color: #1f6b3b; font: 700 11px 'Inter', sans-serif; letter-spacing: .08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; }
+    .hm-card .tag.ongoing { color: #9a6b00; }
+    .hm-card .txt { padding: 16px 18px 18px; }
+    .hm-card h3 { font-family: 'Syne', sans-serif; font-size: 19px; margin: 0 0 4px; }
+    .hm-card .place { color: #6b7280; font-size: 13.5px; }
+    .hm-card .place i { color: #a88734; margin-right: 5px; }
+    .hm-card .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .hm-card .chips span { background: #f4efe2; color: #6a5520; font-size: 12px; font-weight: 600; padding: 5px 9px; border-radius: 8px; }
+
+    /* Services */
+    .hm-dark { background: #14171f; color: #fff; }
+    .hm-dark .hm-h2 { color: #fff; }
+    .hm-dark .hm-lead { color: #aab0bb; }
+    .hm-svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 34px; }
+    @media (max-width: 1000px) { .hm-svc { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .hm-svc { grid-template-columns: 1fr; } }
+    .hm-svc div { background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); border-radius: 16px; padding: 22px; }
+    .hm-svc i { font-size: 22px; color: #d4af37; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 12px; background: rgba(212,175,55,.12); margin-bottom: 14px; }
+    .hm-svc h3 { font-family: 'Syne', sans-serif; font-size: 18px; margin: 0 0 6px; }
+    .hm-svc p { color: #aab0bb; font-size: 14.5px; line-height: 1.6; margin: 0; }
+
+    /* Process */
+    .hm-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 34px; counter-reset: s; }
+    @media (max-width: 1000px) { .hm-steps { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .hm-steps { grid-template-columns: 1fr; } }
+    .hm-steps div { background: #fff; border-radius: 16px; padding: 22px 22px 22px 70px; position: relative; box-shadow: 0 1px 2px rgba(20,23,31,.05); }
+    .hm-steps div::before { counter-increment: s; content: counter(s, decimal-leading-zero); position: absolute; left: 20px; top: 20px; font-family: 'Syne', sans-serif; font-weight: 800; font-size: 26px; color: #a88734; }
+    .hm-steps h3 { font-size: 16.5px; margin: 0 0 5px; font-family: 'Syne', sans-serif; }
+    .hm-steps p { margin: 0; color: #5b6170; font-size: 14.5px; line-height: 1.6; }
+
+    /* Advantage */
+    .hm-adv { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+    @media (max-width: 900px) { .hm-adv { grid-template-columns: 1fr; } }
+    .hm-adv .pics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .hm-adv .pics img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; display: block; background: #e9e5db; }
+    .hm-adv .pics img:first-child { grid-row: span 2; aspect-ratio: auto; height: 100%; }
+    .hm-list { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 14px; }
+    .hm-list li { display: flex; gap: 14px; }
+    .hm-list i { flex: none; width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: #f4efe2; color: #a88734; }
+    .hm-list b { display: block; font-size: 15.5px; }
+    .hm-list span { color: #5b6170; font-size: 14px; line-height: 1.55; }
+
+    /* Founder */
+    .hm-founder { display: grid; grid-template-columns: 320px 1fr; gap: 44px; align-items: center; background: #fff; border-radius: 22px; padding: 34px; box-shadow: 0 8px 30px rgba(20,23,31,.06); }
+    @media (max-width: 800px) { .hm-founder { grid-template-columns: 1fr; padding: 24px; gap: 24px; } }
+    .hm-founder img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 16px; display: block; background: #e9e5db; }
+    .hm-founder .cred { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .hm-founder .cred span { background: #14171f; color: #e6c766; font-size: 12.5px; font-weight: 600; padding: 7px 11px; border-radius: 999px; }
+
+    /* CTA */
+    .hm-cta { background: linear-gradient(135deg, #14171f, #262b38); color: #fff; border-radius: 22px; padding: 40px; display: flex; gap: 24px; align-items: center; justify-content: space-between; flex-wrap: wrap; position: relative; overflow: hidden; }
+    .hm-cta::after { content: ""; position: absolute; right: -80px; top: -80px; width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle, rgba(212,175,55,.35), transparent 70%); }
+    .hm-cta h2 { font-family: 'Syne', sans-serif; font-size: clamp(24px, 3vw, 32px); margin: 0 0 6px; }
+    .hm-cta p { margin: 0; color: #aab0bb; }
+    .hm-cta .hm-ctas { position: relative; z-index: 1; }
+    @media (max-width: 640px) { .hm-cta { padding: 26px; } }
+  </style>
 </head>
-<body class="home-page">
+<body class="home-page home-v2">
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <div class="logo">
@@ -81,263 +185,134 @@
     </div>
   </nav>
 
-  <section class="hero">
-    <div class="hero-container">
-      <div class="hero-content">
-        <h1>Building Your Vision Into Reality</h1>
-        <p class="subtitle">Trusted Residential Construction Specialists · Tamil Nadu</p>
-        <p>Thulir Construction is a Sankari-based company led by a B.E. Civil Engineer with 10+ years of project experience across Tamil Nadu, Karnataka, and Maharashtra. We build Vastu-compliant villas and apartment buildings — delivering structural precision, transparent agreements, and homes built to last.</p>
-        
-        <div class="cta-buttons">
-          <a href="contact.html" class="btn btn-primary">
-            <i class="fas fa-phone-alt"></i>
-            Get Free Consultation
-          </a>
-          <a href="https://erp.thulirconstruction.in/" class="btn btn-erp" target="_blank" rel="noopener noreferrer">
-            <i class="fas fa-hard-hat"></i>
-            Worker Portal
-          </a>
-          <a href="estimate.html" class="btn btn-secondary">
-            <i class="fas fa-box-open"></i>
-            Explore Packages
-          </a>
-        </div>
-        
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-number">18+</span>
-            <span class="stat-label">Buildings Completed</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">100%</span>
-            <span class="stat-label">Client Satisfaction</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-number">2021</span>
-            <span class="stat-label">Established Since</span>
-          </div>
-        </div>
+  <section class="hm-hero">
+    <img class="bg" src="images/gallery-v2/sudharshan-rk-nagar/01.jpg" alt="Finished home built by Thulir Construction in R.K. Nagar, Sankari" fetchpriority="high">
+    <div class="hm-wrap">
+      <div class="hm-kicker">Design &middot; Build &middot; Handover &nbsp;|&nbsp; Sankari, Tamil Nadu</div>
+      <h1>Homes built to <em>last</em>, from plan to keys.</h1>
+      <p>Thulir Construction is a design-and-build residential contractor led by a B.E. Civil Engineer. We handle the plan, 3D elevation, structural design and estimate, then build your home with transparent agreements and engineering on every site.</p>
+      <div class="hm-ctas">
+        <a href="contact.html" class="hm-btn gold"><i class="fas fa-phone-alt"></i> Get a free consultation</a>
+        <a href="gallery.html" class="hm-btn ghost"><i class="fas fa-images"></i> See our projects</a>
+        <a href="estimate.html" class="hm-btn ghost"><i class="fas fa-calculator"></i> Estimate your cost</a>
       </div>
-      
-      <div class="hero-visual">
-        <div class="hero-image-stack">
-          <div class="hero-card hero-card-bg"></div>
-          <div class="hero-card hero-card-accent"></div>
-          <div class="hero-card hero-card-main">
-            <div class="hero-card-content">
-              <img src="cover.jpg" alt="Modern residential building under construction by Thulir Construction" width="1200" height="1145" loading="eager" fetchpriority="high" decoding="async">
-            </div>
-          </div>
-        </div>
-        
-        <div class="floating-badges">
-          <div class="floating-badge">
-            <div class="badge-icon">
-              <i class="fas fa-award"></i>
-            </div>
-            <div class="badge-content">
-              <h4>Premium Quality</h4>
-              <p>Best-in-class materials</p>
-            </div>
-          </div>
-          <div class="floating-badge">
-            <div class="badge-icon">
-              <i class="fas fa-clock"></i>
-            </div>
-            <div class="badge-content">
-              <h4>Timely Delivery</h4>
-              <p>Always on schedule</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-
-  </section>
-
-  <section class="services-section" id="services">
-    <div class="container">
-      <div class="services-inner">
-
-        <!-- Left: sticky header -->
-        <div class="services-header-col">
-          <span class="section-tag">Our Services</span>
-          <h2 class="section-title">Comprehensive<br><em>Construction</em><br>Solutions</h2>
-          <p class="section-subtitle">From concept to completion, we deliver excellence at every stage of your construction journey</p>
-        </div>
-
-        <!-- Right: service list -->
-        <div class="services-grid">
-
-          <div class="service-card">
-            <div class="service-icon"><i class="fa fa-house"></i></div>
-            <div class="service-card-body">
-              <h3>Villa Construction</h3>
-              <p>Custom single-family homes built with structural precision, quality materials, and Vastu alignment — tailored to your family's needs.</p>
-            </div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon"><i class="fa fa-building"></i></div>
-            <div class="service-card-body">
-              <h3>Apartment Buildings</h3>
-              <p>Multi-floor residential complexes designed for durability and space efficiency, engineered to exceed structural standards.</p>
-            </div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon"><i class="fa fa-compass"></i></div>
-            <div class="service-card-body">
-              <h3>Vastu-Compliant Design</h3>
-              <p>Every floor plan carefully laid out in harmony with Vastu principles — blending tradition with modern construction excellence.</p>
-            </div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon"><i class="fa fa-compass-drafting"></i></div>
-            <div class="service-card-body">
-              <h3>Structural Engineering</h3>
-              <p>B.E. Civil Engineer-led structural analysis, elevation design, and planning shared with you before basement work begins.</p>
-            </div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon"><i class="fa fa-list-check"></i></div>
-            <div class="service-card-body">
-              <h3>Project Management</h3>
-              <p>End-to-end oversight with transparent agreements, scheduled payment milestones, and consistent on-site progress updates.</p>
-            </div>
-          </div>
-
-          <div class="service-card">
-            <div class="service-icon"><i class="fa fa-house-circle-check"></i></div>
-            <div class="service-card-body">
-              <h3>Finishing & Handover</h3>
-              <p>Precision interior finishing using professional equipment, followed by thorough cleaning for a pristine, move-in-ready handover.</p>
-            </div>
-          </div>
-
-        </div>
+      <a class="hm-portal" href="https://erp.thulirconstruction.in/" target="_blank" rel="noopener noreferrer"><i class="fas fa-hard-hat"></i> Worker portal &rarr;</a>
+      <div class="hm-stats">
+        <div><b>18+</b><span>buildings completed</span></div>
+        <div><b>50,000+</b><span>sq.ft built</span></div>
+        <div><b id="hmOngoing">3</b><span>under construction</span></div>
+        <div><b>2021</b><span>established</span></div>
       </div>
     </div>
   </section>
 
-  <!-- Founder Section -->
-  <section class="founder-section">
-    <div class="container">
-      <div class="founder-grid">
-        <div class="founder-image-wrap">
-          <div class="founder-photo-frame">
-            <img src="images/founder.jpeg" alt="Founder of Thulir Construction" width="320" height="320" loading="lazy" decoding="async"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-            <i class="fas fa-user-tie founder-photo-placeholder" style="display:none;"></i>
-          </div>
-          <span class="founder-img-badge"><i class="fas fa-award"></i> &nbsp;B.E. Civil Engineer</span>
+  <section class="hm-sec">
+    <div class="hm-wrap">
+      <div class="hm-head">
+        <div>
+          <div class="hm-kicker">Our work</div>
+          <h2 class="hm-h2">Recently <em>completed</em> homes</h2>
+          <p class="hm-lead">Villas, rental homes and apartments across Sankari, Salem, Erode, Namakkal and Coimbatore.</p>
         </div>
+        <a class="hm-link" href="gallery.html">View all projects &rarr;</a>
+      </div>
+      <div class="hm-proj" id="hmProj"></div>
+    </div>
+  </section>
 
-        <div class="founder-details">
-          <span class="founder-label">Meet the Founder</span>
-          <h2 class="founder-heading">Built on Expertise,<br>Driven by Vision</h2>
+  <section class="hm-sec hm-dark" id="services">
+    <div class="hm-wrap">
+      <div class="hm-kicker">What we do</div>
+      <h2 class="hm-h2">Everything for your home, <em>under one roof</em></h2>
+      <p class="hm-lead">One team from the first sketch to the final clean-up, so nothing falls between a designer, an engineer and a contractor.</p>
+      <div class="hm-svc">
+        <div><i class="fas fa-compass-drafting"></i><h3>Planning &amp; 3D elevation</h3><p>Vastu-friendly floor plans and realistic 3D elevations, so you see your home before work starts.</p></div>
+        <div><i class="fas fa-ruler-combined"></i><h3>Structural design &amp; estimate</h3><p>Engineer-led structural design, bar bending schedule and a detailed BOQ estimate you can check line by line.</p></div>
+        <div><i class="fas fa-stamp"></i><h3>Approval drawings</h3><p>Government approval drawings prepared for your local body, so permissions are in order.</p></div>
+        <div><i class="fas fa-house"></i><h3>Turnkey construction</h3><p>Independent villas, own-plus-rental houses and apartment buildings, built by our own site team.</p></div>
+        <div><i class="fas fa-plug"></i><h3>Electrical &amp; plumbing</h3><p>Planned electrical points and plumbing layouts, laid out before plastering, not as an afterthought.</p></div>
+        <div><i class="fas fa-paint-roller"></i><h3>Interiors &amp; finishing</h3><p>Renovation, interiors and finishing works, finished with power-trowel floors and a clean handover.</p></div>
+      </div>
+    </div>
+  </section>
 
-          <div class="founder-credentials">
-            <div class="credential-item">
-              <div class="credential-icon"><i class="fas fa-drafting-compass"></i></div>
-              <div class="credential-text">
-                <h4>B.E. Civil Engineer &amp; Structural Expert</h4>
-                <p>Deep expertise in structural and building construction with proven technical knowledge.</p>
-              </div>
-            </div>
-            <div class="credential-item">
-              <div class="credential-icon"><i class="fas fa-briefcase"></i></div>
-              <div class="credential-text">
-                <h4>Proven Project Leadership</h4>
-                <p>Former Project Head in Bangalore, overseeing large-scale residential &amp; commercial builds across Karnataka, Mysore, and Maharashtra.</p>
-              </div>
-            </div>
-            <div class="credential-item">
-              <div class="credential-icon"><i class="fas fa-seedling"></i></div>
-              <div class="credential-text">
-                <h4>Founder of Thulir Construction</h4>
-                <p>Established in Oct 2021 to deliver structurally sound, Vastu-compliant buildings with transparency and client-first values.</p>
-              </div>
-            </div>
-            <div class="credential-item">
-              <div class="credential-icon"><i class="fas fa-building"></i></div>
-              <div class="credential-text">
-                <h4>Track Record of Success</h4>
-                <p>18+ buildings completed, with multiple projects currently in progress across Tamil Nadu.</p>
-              </div>
-            </div>
+  <section class="hm-sec">
+    <div class="hm-wrap">
+      <div class="hm-kicker">How we build</div>
+      <h2 class="hm-h2">A clear process, <em>step by step</em></h2>
+      <p class="hm-lead">You always know what happens next, what it costs and when it will be done.</p>
+      <div class="hm-steps">
+        <div><h3>Site visit &amp; requirement</h3><p>We visit your plot, understand your family's needs and budget, and check the local rules.</p></div>
+        <div><h3>Plan, elevation &amp; estimate</h3><p>Floor plan, 3D elevation, structural design and a detailed estimate, shared for your approval.</p></div>
+        <div><h3>Transparent agreement</h3><p>A written agreement with full specifications and stage-wise payments. No hidden extras.</p></div>
+        <div><h3>Construction with updates</h3><p>Our team builds with our own mixers, vibrators and power trowels, with regular photo updates.</p></div>
+        <div><h3>Quality checks</h3><p>Anti-termite treatment after soil filling and leakage tests with PU grouting before plastering.</p></div>
+        <div><h3>Clean handover</h3><p>Every room cleaned and checked before we hand over the keys to your new home.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-sec" style="padding-top:0">
+    <div class="hm-wrap hm-adv">
+      <div class="pics">
+        <img src="images/gallery-v2/sengodan-akkamapetti/01.jpg" alt="Completed G+1 house in Akkamapetti" loading="lazy">
+        <img src="images/gallery-v2/sengodan-akkamapetti/04.jpg" alt="Finished interior" loading="lazy">
+        <img src="images/gallery-v2/rajendran-sk-nagar/06.jpg" alt="Balcony cladding detail" loading="lazy">
+      </div>
+      <div>
+        <div class="hm-kicker">The Thulir advantage</div>
+        <h2 class="hm-h2">Details that keep a home <em>strong</em></h2>
+        <ul class="hm-list">
+          <li><i class="fas fa-shield-alt"></i><div><b>Anti-termite treatment</b><span>Done after soil filling, for long-lasting protection.</span></div></li>
+          <li><i class="fas fa-droplet"></i><div><b>Leakage testing</b><span>Water tests and pressure PU grouting before plastering.</span></div></li>
+          <li><i class="fas fa-drafting-compass"></i><div><b>Structure checked early</b><span>Structural analysis and elevation preview before the basement is complete.</span></div></li>
+          <li><i class="fas fa-gears"></i><div><b>Our own equipment</b><span>Mixers, needle vibrators and power trowels on every site.</span></div></li>
+          <li><i class="fas fa-file-contract"></i><div><b>Clear agreements</b><span>Specifications and payment stages written down from day one.</span></div></li>
+        </ul>
+        <a class="hm-link" style="display:inline-block;margin-top:20px" href="Distinction.html">Read more about our quality &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-sec" style="padding-top:0">
+    <div class="hm-wrap">
+      <div class="hm-head">
+        <div>
+          <div class="hm-kicker">On site now</div>
+          <h2 class="hm-h2">Projects <em>under construction</em></h2>
+        </div>
+        <a class="hm-link" href="gallery.html">Follow their progress &rarr;</a>
+      </div>
+      <div class="hm-proj" id="hmOngoingList"></div>
+    </div>
+  </section>
+
+  <section class="hm-sec" style="padding-top:0">
+    <div class="hm-wrap">
+      <div class="hm-founder">
+        <img src="images/founder.jpeg" alt="Nithish Kumar, founder of Thulir Construction" loading="lazy">
+        <div>
+          <div class="hm-kicker">Meet the founder</div>
+          <h2 class="hm-h2">Built on <em>engineering</em>, run with care</h2>
+          <p class="hm-lead">Nithish Kumar is a B.E. Civil Engineer and the Founder &amp; Project Head of Thulir Construction. Before starting Thulir in October 2021, he worked as a Project Head in Bangalore on residential and commercial projects across Karnataka, Mysore and Maharashtra. Today he personally leads the design, structure and site work of every Thulir home.</p>
+          <div class="cred">
+            <span>B.E. Civil Engineer</span><span>Former Project Head, Bangalore</span><span>Founded Oct 2021</span><span>18+ buildings</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="why-choose-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Why Thulir?</span>
-        <h2 class="section-title">The Thulir Advantage</h2>
-        <p class="section-subtitle">Our commitment to innovation and excellence sets us apart in the construction industry</p>
-      </div>
-      
-      <div class="features-grid">
-        <div class="feature-item">
-          <div class="feature-icon">
-            <i class="fas fa-shield-alt"></i>
-          </div>
-          <h4>Anti-Termite Treatment</h4>
-          <p>Comprehensive treatment after soil filling ensures long-lasting protection for your investment.</p>
+  <section class="hm-sec" style="padding-top:0">
+    <div class="hm-wrap">
+      <div class="hm-cta">
+        <div>
+          <h2>Planning to build your home?</h2>
+          <p>Talk to us about your plot, budget and timeline. The first consultation is free.</p>
         </div>
-        
-        <div class="feature-item">
-          <div class="feature-icon">
-            <i class="fas fa-file-contract"></i>
-          </div>
-          <h4>Transparent Agreements</h4>
-          <p>Detailed contracts with complete specifications and payment schedules for total clarity.</p>
-        </div>
-        
-        <div class="feature-item">
-          <div class="feature-icon">
-            <i class="fas fa-drafting-compass"></i>
-          </div>
-          <h4>Structural Analysis</h4>
-          <p>In-depth analysis and elevation previews shared before basement work completion.</p>
-        </div>
-        
-        <div class="feature-item">
-          <div class="feature-icon">
-            <i class="fas fa-droplet"></i>
-          </div>
-          <h4>Leakage Testing</h4>
-          <p>Rigorous water leakage tests with pressure PU grout treatment before plastering.</p>
-        </div>
-        
-        <div class="feature-item">
-          <div class="feature-icon">
-            <i class="fas fa-gears"></i>
-          </div>
-          <h4>Advanced Equipment</h4>
-          <p>State-of-the-art machinery including mixers, vibrators, and power tools for superior quality.</p>
-        </div>
-        
-        <div class="feature-item">
-          <div class="feature-icon">
-            <i class="fas fa-house-circle-check"></i>
-          </div>
-          <h4>Pristine Handovers</h4>
-          <p>Thorough cleaning of every space before handover, ensuring a flawless finish.</p>
-        </div>
-
-        <div class="feature-item">
-          <div class="feature-icon">
-            <i class="fas fa-compass"></i>
-          </div>
-          <h4>Vastu-Compliant Design</h4>
-          <p>Every structure is designed in alignment with Vastu principles, blending tradition with modern construction excellence.</p>
+        <div class="hm-ctas">
+          <a href="tel:+917418477647" class="hm-btn gold"><i class="fas fa-phone-alt"></i> +91 74184 77647</a>
+          <a href="https://wa.me/917418477647" class="hm-btn wa" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp us</a>
         </div>
       </div>
     </div>
@@ -394,10 +369,32 @@
   </footer>
 
   <!-- WhatsApp Float Button -->
-  <a href="https://wa.me/917418477647" class="whatsapp-float" target="_blank" rel="noopener noreferrer" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <a href="https://wa.me/917418477647" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
     <i class="fab fa-whatsapp"></i>
   </a>
 
+
+
+  <script>
+  (function () {
+    var P = window.GALLERY_V2 || [];
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function card(p) {
+      return '<a class="hm-card" href="gallery.html#' + p.slug + '">' +
+        '<div class="pic"><img loading="lazy" decoding="async" src="images/gallery-v2/' + p.slug + '/t/' + p.photos[0].f + '" alt="' + esc(p.name) + '">' +
+        '<span class="tag ' + p.status + '">' + (p.status === 'ongoing' ? 'Ongoing' : 'Completed') + '</span></div>' +
+        '<div class="txt"><h3>' + esc(p.name) + '</h3><div class="place"><i class="fas fa-location-dot"></i>' + esc(p.place) + '</div>' +
+        '<div class="chips">' + p.specs.slice(0, 3).map(function (s) { return '<span>' + esc(s) + '</span>'; }).join('') + '</div></div></a>';
+    }
+    var featured = ['sasi-paramathi', 'sudharshan-rk-nagar', 'sengodan-akkamapetti', 'rajendran-sk-nagar', 'dinesh-bhavani', 'gopal-thangayur'];
+    document.getElementById('hmProj').innerHTML = featured.map(function (s) {
+      return P.filter(function (p) { return p.slug === s; })[0];
+    }).filter(Boolean).map(card).join('');
+    var on = P.filter(function (p) { return p.status === 'ongoing'; });
+    document.getElementById('hmOngoingList').innerHTML = on.map(card).join('');
+    if (on.length) document.getElementById('hmOngoing').textContent = on.length;
+  })();
+  </script>
   <script src="nav.js"></script>
 </body>
 </html>
