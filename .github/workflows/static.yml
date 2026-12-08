@@ -32,7 +32,7 @@ jobs:
             --exclude='.git/' --exclude='.github/' --exclude='.claude/' \
             --exclude='.firebaserc' --exclude='.gitignore' --exclude='firebase.json' \
             --exclude='node_modules/' --exclude='generate-manifest.bat' \
-            --exclude='photo-manager.html' --exclude='admin.html' --exclude='admin-server.js' \
+            --exclude='photo-manager.html' --exclude='admin.html' --filter='-s /Distinction.html' --filter='-s /package.html' --filter='-s /agreement.html' --exclude='admin-server.js' \
             --exclude='compress-images.js' --exclude='package.json' --exclude='package-lock.json' \
             -e "ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" \
             ./ erpadmin@194.163.185.44:./
