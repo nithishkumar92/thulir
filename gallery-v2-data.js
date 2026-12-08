@@ -408,7 +408,8 @@ window.GALLERY_V2 = [
   "place": "Konganapuram Road, Sankari",
   "value": "",
   "specs": [
-   "Residence",
+   "2 × 2BHK",
+   "G + 1",
    "2022"
   ],
   "photos": [
