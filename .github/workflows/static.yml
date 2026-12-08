@@ -1,10 +1,16 @@
-name: Deploy to Firebase Hosting
+name: Deploy website to VPS
 
+# Every push to main copies the site to the VPS (nginx serves /var/www/thulirconstruction.in).
+# The SSH key in VPS_SSH_KEY is locked on the server to rsync into that one folder only (rrsync).
 on:
   push:
     branches:
       - main
   workflow_dispatch:
+
+concurrency:
+  group: deploy-vps
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -13,8 +19,26 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Install Firebase CLI
-        run: npm install -g firebase-tools
+      - name: Set up SSH key
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.VPS_SSH_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          echo "194.163.185.44 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOA/ZuYDP8yzl64b+BY6XJTMAlha4O0+JG4ZqWVKLvJ8" > ~/.ssh/known_hosts
 
-      - name: Deploy to Firebase Hosting
-        run: firebase deploy --only hosting --token ${{ secrets.FIREBASE_TOKEN }}
+      - name: Copy site to VPS
+        run: |
+          rsync -rlptz --delete --delete-delay \
+            --exclude='.git/' --exclude='.github/' --exclude='.claude/' \
+            --exclude='.firebaserc' --exclude='.gitignore' --exclude='firebase.json' \
+            --exclude='node_modules/' --exclude='generate-manifest.bat' \
+            --exclude='photo-manager.html' --exclude='admin.html' --exclude='admin-server.js' \
+            --exclude='compress-images.js' --exclude='package.json' --exclude='package-lock.json' \
+            -e "ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" \
+            ./ erpadmin@194.163.185.44:./
+
+      - name: Check the live site
+        run: |
+          sleep 3
+          curl -fsS -o /dev/null -w "home %{http_code}\n" https://www.thulirconstruction.in/
+          curl -fsS -o /dev/null -w "gallery %{http_code}\n" https://www.thulirconstruction.in/gallery.html
