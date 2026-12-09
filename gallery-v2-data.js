@@ -222,6 +222,51 @@ window.GALLERY_V2 = [
   ]
  },
  {
+  "slug": "sekar-sk-nagar",
+  "name": "Sekar — S.K. Nagar",
+  "type": "villa",
+  "status": "completed",
+  "place": "S.K. Nagar, Sankari",
+  "value": "₹70 Lakh",
+  "specs": [
+   "GF 2BHK + FF 1BHK",
+   "G + 1",
+   "2024"
+  ],
+  "photos": [
+   {
+    "f": "01.jpg",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "f": "02.jpg",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "f": "03.jpg",
+    "w": 1200,
+    "h": 1600
+   },
+   {
+    "f": "04.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "f": "05.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "f": "06.jpg",
+    "w": 1200,
+    "h": 900
+   }
+  ]
+ },
+ {
   "slug": "manikandan-rk-nagar",
   "name": "Manikandan — R.K. Nagar",
   "type": "villa",
@@ -272,9 +317,10 @@ window.GALLERY_V2 = [
   "type": "villa",
   "status": "completed",
   "place": "Thangayur, Sankari",
-  "value": "",
+  "value": "₹40 Lakh",
   "specs": [
    "2BHK independent house",
+   "1,350 sq.ft carpet",
    "2025"
   ],
   "photos": [
@@ -406,7 +452,7 @@ window.GALLERY_V2 = [
   "type": "villa",
   "status": "completed",
   "place": "Konganapuram Road, Sankari",
-  "value": "",
+  "value": "₹35 Lakh",
   "specs": [
    "2 × 2BHK",
    "G + 1",
@@ -658,34 +704,6 @@ window.GALLERY_V2 = [
    },
    {
     "f": "08.jpg",
-    "w": 1200,
-    "h": 900
-   }
-  ]
- },
- {
-  "slug": "sekar-sk-nagar",
-  "name": "Sekar — S.K. Nagar",
-  "type": "villa",
-  "status": "completed",
-  "place": "S.K. Nagar, Sankari",
-  "value": "",
-  "specs": [
-   "Bhoomi pooja Aug 2022"
-  ],
-  "photos": [
-   {
-    "f": "01.jpg",
-    "w": 1200,
-    "h": 900
-   },
-   {
-    "f": "02.jpg",
-    "w": 1200,
-    "h": 900
-   },
-   {
-    "f": "03.jpg",
     "w": 1200,
     "h": 900
    }
